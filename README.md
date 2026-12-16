@@ -4,6 +4,12 @@ Imágenes Docker optimizadas para despliegues de infraestructura con Terragrunt,
 
 ## Imágenes disponibles
 
+Todas las imágenes publicadas soportan `linux/amd64` y `linux/arm64`. Para construir la imagen Node.js 24 localmente en ARM64:
+
+```bash
+docker build --platform linux/arm64 -f node/Dockerfile-node24-pnpm -t karibu/terragrunt-deploy:node-24-pnpm .
+```
+
 ### Node.js
 
 #### `node-20`
